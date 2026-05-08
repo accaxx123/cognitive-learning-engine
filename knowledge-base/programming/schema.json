@@ -1,0 +1,209 @@
+{
+  "domain": "programming",
+  "domain_name": "编程",
+  "schemas": [
+    {
+      "id": "function_call",
+      "name": "函数调用",
+      "description": "一个函数可以调用另一个函数，执行完后返回继续",
+      "prerequisites": [],
+      "dependents": ["loop_basics", "recursion"],
+      "intrinsic_load": 2,
+      "diagnostic_questions": [
+        {
+          "question": "函数是什么？",
+          "options": [
+            "一段可重复执行的代码",
+            "数学公式",
+            "变量名",
+            "注释"
+          ],
+          "correct": 0,
+          "maps_to": null
+        },
+        {
+          "question": "函数A调用函数B时，会发生什么？",
+          "options": [
+            "A停止执行，B开始",
+            "A暂停，B执行完后A继续",
+            "A和B同时执行",
+            "B先执行，再执行A"
+          ],
+          "correct": 1,
+          "maps_to": null
+        }
+      ],
+      "teaching_segments": [
+        {
+          "type": "concept",
+          "icap_level": "P",
+          "content": "函数调用：函数A的代码中写了函数B的名字（加括号），就会跳去执行B，B执行完后回到A继续。\n\n就像你请人帮忙：你（A）让朋友（B）去买东西，你暂停等待，朋友买完回来，你继续做事。",
+          "duration_minutes": 3
+        },
+        {
+          "type": "worked_example",
+          "icap_level": "P",
+          "content": "def greet(name):\n    print('你好', name)\n\ndef main():\n    greet('小明')  # 调用greet\n    print('再见')    # greet执行完后继续\n\n执行main()：\n1. 调用greet('小明') → 输出'你好 小明'\n2. 回到main，执行print('再见')",
+          "duration_minutes": 3
+        },
+        {
+          "type": "practice",
+          "icap_level": "A",
+          "content": "写出以下代码的输出结果：\ndef add(a, b):\n    return a + b\n\ndef main():\n    result = add(3, 5)\n    print(result)\n    print(add(1, 2))",
+          "duration_minutes": 5
+        },
+        {
+          "type": "integration",
+          "icap_level": "C",
+          "content": "如果你要写一个程序：先问用户姓名，再打印问候语，再打印今天的天气。你会怎么拆分成函数？为什么？",
+          "duration_minutes": 5
+        }
+      ],
+      "exercises": {
+        "P": ["阅读：函数调用的执行流程"],
+        "A": ["读代码写输出", "函数调用配对"],
+        "C": ["解释函数调用的执行流程", "设计函数拆分方案"],
+        "I": ["讨论：为什么要把代码拆成函数而不是全写在一起？"]
+      }
+    },
+    {
+      "id": "loop_basics",
+      "name": "循环基础",
+      "description": "重复执行一段代码，直到条件不满足",
+      "prerequisites": ["function_call"],
+      "dependents": ["recursion"],
+      "intrinsic_load": 3,
+      "diagnostic_questions": [
+        {
+          "question": "函数调用时代码的执行顺序是？",
+          "options": [
+            "从头到尾一行行执行",
+            "遇到函数调用就跳过去执行",
+            "随机执行",
+            "同时执行所有行"
+          ],
+          "correct": 1,
+          "maps_to": "function_call"
+        },
+        {
+          "question": "循环的作用是什么？",
+          "options": [
+            "跳过代码",
+            "重复执行代码",
+            "删除代码",
+            "注释代码"
+          ],
+          "correct": 1,
+          "maps_to": null
+        }
+      ],
+      "teaching_segments": [
+        {
+          "type": "concept",
+          "icap_level": "P",
+          "content": "循环：让一段代码重复执行多次。\n\nfor循环：知道要重复几次\nwhile循环：不知道具体几次，满足条件就继续\n\n就像洗碗：for洗5个碗，while碗还没洗完就继续洗。",
+          "duration_minutes": 3
+        },
+        {
+          "type": "worked_example",
+          "icap_level": "P",
+          "content": "# for循环：打印1到5\nfor i in range(1, 6):\n    print(i)\n\n# while循环：猜数字\nsecret = 7\nguess = 0\nwhile guess != secret:\n    guess = int(input('猜一个数字：'))\nprint('猜对了！')",
+          "duration_minutes": 4
+        },
+        {
+          "type": "practice",
+          "icap_level": "A",
+          "content": "1. 用for循环计算1+2+3+...+10\n2. 用while循环找出第一个大于100的7的倍数",
+          "duration_minutes": 5
+        },
+        {
+          "type": "integration",
+          "icap_level": "C",
+          "content": "如果让你打印九九乘法表，你会怎么用循环实现？先想想需要几层循环，每层做什么。",
+          "duration_minutes": 5
+        }
+      ],
+      "exercises": {
+        "P": ["阅读：for和while循环的语法"],
+        "A": ["补全循环代码", "写出循环输出"],
+        "C": ["解释循环的执行过程", "设计循环解决实际问题"],
+        "I": ["讨论：for和while分别适合什么场景？"]
+      }
+    },
+    {
+      "id": "recursion",
+      "name": "递归",
+      "description": "函数调用自己，通过基准情况终止",
+      "prerequisites": ["function_call", "loop_basics"],
+      "dependents": [],
+      "intrinsic_load": 4,
+      "diagnostic_questions": [
+        {
+          "question": "函数A调用函数B时，执行流程是？",
+          "options": [
+            "A和B同时执行",
+            "A暂停，B执行完后A继续",
+            "B执行完后A重新开始",
+            "A直接跳过B"
+          ],
+          "correct": 1,
+          "maps_to": "function_call"
+        },
+        {
+          "question": "循环的作用是什么？",
+          "options": [
+            "跳过代码",
+            "重复执行代码",
+            "删除代码",
+            "创建函数"
+          ],
+          "correct": 1,
+          "maps_to": "loop_basics"
+        },
+        {
+          "question": "什么是递归？",
+          "options": [
+            "函数调用另一个不同的函数",
+            "函数调用自己",
+            "函数被多次定义",
+            "函数没有返回值"
+          ],
+          "correct": 1,
+          "maps_to": null
+        }
+      ],
+      "teaching_segments": [
+        {
+          "type": "concept",
+          "icap_level": "P",
+          "content": "递归：函数调用自己。\n\n两个必要条件：\n1. 基准情况（base case）：停止条件，没有它会无限调用\n2. 递归步骤：把问题变小，调用自己\n\n就像俄罗斯套娃：打开一个，里面有一个更小的，直到最小的那个没有套娃了（基准情况）。",
+          "duration_minutes": 3
+        },
+        {
+          "type": "worked_example",
+          "icap_level": "P",
+          "content": "def countdown(n):\n    if n <= 0:          # 基准情况\n        print('发射！')\n        return\n    print(n)\n    countdown(n - 1)    # 调用自己，n变小\n\ncountdown(5)\n# 输出：5, 4, 3, 2, 1, 发射！",
+          "duration_minutes": 4
+        },
+        {
+          "type": "practice",
+          "icap_level": "A",
+          "content": "1. 写出factorial(5)的执行过程（5! = 5×4×3×2×1）\n2. 以下递归函数有什么问题？\ndef count(n):\n    print(n)\n    count(n+1)",
+          "duration_minutes": 5
+        },
+        {
+          "type": "integration",
+          "icap_level": "C",
+          "content": "递归和循环都能实现重复操作。用你自己的话说说：什么时候用递归比循环更好？",
+          "duration_minutes": 5
+        }
+      ],
+      "exercises": {
+        "P": ["阅读：递归的定义和两个必要条件"],
+        "A": ["追踪递归执行过程", "找递归代码的bug"],
+        "C": ["解释为什么需要基准情况", "比较递归和循环的优劣"],
+        "I": ["讨论：递归会栈溢出吗？什么情况下会？"]
+      }
+    }
+  ]
+}

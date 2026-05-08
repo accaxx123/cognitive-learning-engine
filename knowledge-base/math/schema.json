@@ -1,0 +1,53 @@
+{
+  "domain": "math",
+  "domain_name": "数学",
+  "schemas": [
+    {
+      "id": "set_theory",
+      "name": "集合论基础",
+      "description": "集合的定义、表示方法、基本运算",
+      "prerequisites": [],
+      "dependents": ["function_definition", "probability"],
+      "intrinsic_load": 2,
+      "diagnostic_questions": [
+        {
+          "question": "以下哪个是集合的正确表示？",
+          "options": [
+            "A = {1, 2, 3}",
+            "A = 1, 2, 3",
+            "A = (1, 2, 3)",
+            "A = [1, 2, 3]"
+          ],
+          "correct": 0,
+          "maps_to": null
+        }
+      ],
+      "teaching_segments": [
+        {
+          "type": "concept",
+          "icap_level": "P",
+          "content": "集合：具有某种特定性质的事物的总体。\n\n表示方法：\n1. 列举法：A = {1, 2, 3}\n2. 描述法：B = {x | x > 0}\n\n元素与集合的关系：属于(∈)或不属于(∉)",
+          "duration_minutes": 3
+        },
+        {
+          "type": "practice",
+          "icap_level": "A",
+          "content": "1. 用列举法表示：所有小于5的正整数\n2. 判断：0 ∈ {0, 1, 2} 对吗？",
+          "duration_minutes": 5
+        },
+        {
+          "type": "integration",
+          "icap_level": "C",
+          "content": "用自己的话说说：集合和列表有什么区别？为什么需要集合这个概念？",
+          "duration_minutes": 5
+        }
+      ],
+      "exercises": {
+        "P": ["阅读：集合的定义和表示方法"],
+        "A": ["列举法写集合", "判断元素是否属于集合"],
+        "C": ["解释集合的概念", "比较集合和列表"],
+        "I": ["讨论：空集有什么意义？"]
+      }
+    }
+  ]
+}

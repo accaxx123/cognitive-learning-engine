@@ -1,0 +1,30 @@
+{
+  "version": "1.0",
+  "domains": {
+    "physics": {
+      "name": "物理学",
+      "description": "研究物质、能量及其相互作用",
+      "schema_count": 3,
+      "schemas": ["force_definition", "newton_law_1", "newton_law_2"]
+    },
+    "programming": {
+      "name": "编程",
+      "description": "计算机程序设计",
+      "schema_count": 3,
+      "schemas": ["function_call", "loop_basics", "recursion"]
+    },
+    "math": {
+      "name": "数学",
+      "description": "数量、结构、变化、空间",
+      "schema_count": 1,
+      "schemas": ["set_theory"]
+    },
+    "psychology": {
+      "name": "心理学",
+      "description": "研究心理现象和行为的科学",
+      "schema_count": 1,
+      "schemas": ["history_of_psychology"]
+    }
+  },
+  "last_updated": "2026-05-08"
+}

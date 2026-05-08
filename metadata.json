@@ -1,0 +1,6 @@
+{
+  "name": "cognitive-learning-engine",
+  "type": "skill",
+  "author": "user",
+  "description": "基于CLT+ICAP的AI学习导师。输入想学的概念，系统诊断图式库存，生成个性化学习路径，引导从P→A→C→I逐层深入。"
+}

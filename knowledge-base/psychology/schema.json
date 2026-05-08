@@ -1,0 +1,76 @@
+{
+  "id": "history_of_psychology",
+  "name": "心理学历史",
+  "domain": "psychology",
+  "description": "心理学作为一门学科的发展历程，从哲学分离到现代流派演变",
+  "prerequisites": [],
+  "dependents": ["behaviorism", "psychoanalysis", "cognitive_psychology"],
+  "intrinsic_load": 3,
+  "diagnostic_questions": [
+    {
+      "question": "心理学作为独立学科正式诞生的标志是？",
+      "options": [
+        "1879年冯特在莱比锡建立第一个心理学实验室",
+        "1900年弗洛伊德出版《梦的解析》",
+        "1913年华生发表行为主义宣言",
+        "1967年奈瑟出版《认知心理学》"
+      ],
+      "correct": 0,
+      "maps_to": "none"
+    },
+    {
+      "question": "以下哪个流派最关注无意识心理过程？",
+      "options": [
+        "构造主义",
+        "机能主义",
+        "精神分析",
+        "行为主义"
+      ],
+      "correct": 2,
+      "maps_to": "none"
+    },
+    {
+      "question": "心理学的三大势力分别是指？",
+      "options": [
+        "构造主义、机能主义、格式塔",
+        "精神分析、行为主义、人本主义",
+        "认知心理学、进化心理学、神经科学",
+        "社会心理学、发展心理学、临床心理学"
+      ],
+      "correct": 1,
+      "maps_to": "none"
+    }
+  ],
+  "teaching_segments": [
+    {
+      "type": "concept",
+      "icap_level": "P",
+      "content": "心理学历史的主线：从哲学思辨→科学实验→多流派并存",
+      "duration_minutes": 10
+    },
+    {
+      "type": "worked_example",
+      "icap_level": "P",
+      "content": "冯特1879年建立实验室的意义：将内省法系统化，使心理学脱离哲学",
+      "duration_minutes": 5
+    },
+    {
+      "type": "practice",
+      "icap_level": "A",
+      "content": "按时间线排列各流派的兴起顺序",
+      "duration_minutes": 5
+    },
+    {
+      "type": "integration",
+      "icap_level": "C",
+      "content": "用一句话概括心理学百年发展的核心矛盾",
+      "duration_minutes": 5
+    }
+  ],
+  "exercises": {
+    "P": ["阅读材料：心理学五大流派简介"],
+    "A": ["选择题：流派与代表人物匹配", "排序题：按时间排列流派"],
+    "C": ["开放题：心理学发展背后的推动力是什么？"],
+    "I": ["讨论：心理学是否应该追求自然科学的客观性？"]
+  }
+}
